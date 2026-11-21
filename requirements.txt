@@ -1,4 +1,13 @@
+# Instalar torch CPU con: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 pandas
+numpy
 matplotlib
 pillow
 ipykernel
+torch
+torchvision
+timm
+open_clip_torch
+scikit-learn
+opencv-python-headless
+tqdm
