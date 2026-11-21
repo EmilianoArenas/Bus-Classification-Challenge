@@ -83,6 +83,7 @@ Voto: LOO 0.933 / 0.931. Dist. test 539/1802/614/474/557. Acuerdo con sub02: 0.9
 | 2026-11-19 | sub03_ensB_vote5.csv | ENS-B voto 5 métodos | 0.931 | 539/1802/614/474/557 | 0.892 |
 | 2026-11-20 | sub04_ensB_pseudo_f06_C03.csv | ENS-B lspread30 + self-training (frac .6, C .3) | 0.931 | 417/2062/496/451/560 | 0.964 |
 | 2026-11-20 | sub05_ft_ensemble.csv | Fine-tuning 2-fold OOF DINOv2-L + DINOv2-B (448x196) sobre pseudo-labels sub04 (top 70%/clase) | — | 386/2133/478/454/535 | **0.984** |
+| 2026-11-21 | sub06_ft_l_ensB_tiebreak.csv | Blend 0.50 ft_dinov2_l + 0.35 ft_dinov2_b + 0.15 sub04 (maestro pseudo_sub05.csv) | — | 385/2126/478/453/544 | **0.984** |
 
 ### 2026-11-20 — auto-entrenamiento (src/pseudo.py, notes/exp_pseudo_ensB.txt)
 lspread k30 (ENS-B) -> por clase predicha, top `frac` más confiables de test+extra como pseudo-etiquetas ->
