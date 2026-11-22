@@ -3,7 +3,7 @@
 Kaggle: [Few-shot learning for bus classification challenge](https://www.kaggle.com/competitions/few-shot-learning-for-bus-classification-challenge)
 — 5 classes, only 15 labelled images (3 per class), 3,986 test + 3,971 unlabelled extra images. Metric: macro-F1.
 
-**Best so far:** `submissions/sub05_ft_ensemble.csv` → public LB **0.984** (2-fold cross-fitted DINOv2-L + DINOv2-B fine-tuned on `sub04` pseudo-labels; organizer baseline ≈ 0.51).
+**Best so far:** `submissions/sub10_5model_ft_consensus.csv` → public LB **0.988** (5-model Round-1 + Round-2 fine-tuned DINOv2 consensus ensemble; organizer baseline ≈ 0.51).
 Full experiment log: [notes/RESULTS.md](notes/RESULTS.md).
 
 ## Method (current)

@@ -83,7 +83,11 @@ Voto: LOO 0.933 / 0.931. Dist. test 539/1802/614/474/557. Acuerdo con sub02: 0.9
 | 2026-11-19 | sub03_ensB_vote5.csv | ENS-B voto 5 métodos | 0.931 | 539/1802/614/474/557 | 0.892 |
 | 2026-11-20 | sub04_ensB_pseudo_f06_C03.csv | ENS-B lspread30 + self-training (frac .6, C .3) | 0.931 | 417/2062/496/451/560 | 0.964 |
 | 2026-11-20 | sub05_ft_ensemble.csv | Fine-tuning 2-fold OOF DINOv2-L + DINOv2-B (448x196) sobre pseudo-labels sub04 (top 70%/clase) | — | 386/2133/478/454/535 | **0.984** |
-| 2026-11-21 | sub06_ft_l_ensB_tiebreak.csv | Blend 0.50 ft_dinov2_l + 0.35 ft_dinov2_b + 0.15 sub04 (maestro pseudo_sub05.csv) | — | 385/2126/478/453/544 | **0.984** |
+| 2026-11-21 | sub06_ft_l_ensB_tiebreak.csv | Blend 0.50 ft_dinov2_l + 0.35 ft_dinov2_b + 0.15 sub04 (maestro pseudo_sub05.csv) | — | 385/2126/478/453/544 | 0.984 |
+| 2026-11-21 | sub07_ft_r2_ensemble.csv | Fine-tuning R2 2-fold OOF (dinov2_l_reg4 .425 + dinov2_l .425 + dinov2_b_reg4 .15, KEEP_FRAC .85) | — | 381/2131/476/457/541 | **0.985** |
+| 2026-11-21 | sub09_r2_lreg_mega_blend.csv | Blend 0.50 r2_l_reg + 0.25 r2_l + 0.25 mega_logreg (infló RTP/CONGEsa a costa de bus_generic) | — | 378/2116/484/464/544 | 0.982 |
+| 2026-11-21 | sub10_5model_ft_consensus.csv | Consenso 5 modelos GPU (.30 r2_l + .20 r2_b_reg + .20 r2_l_reg + .20 r1_l + .10 r1_b) | — | 382/2133/477/456/538 | **0.988** |
+| 2026-11-21 | sub12_ft_8model_grand_ensemble.csv | Blend 0.55 R3 (518x224 4-fold) + 0.45 sub10 (subió peso reg4 a .48 y revirtió 5 de los 11 cambios de sub10) | — | 378/2134/480/454/540 | 0.987 |
 
 ### 2026-11-20 — auto-entrenamiento (src/pseudo.py, notes/exp_pseudo_ensB.txt)
 lspread k30 (ENS-B) -> por clase predicha, top `frac` más confiables de test+extra como pseudo-etiquetas ->
